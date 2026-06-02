@@ -1,0 +1,11 @@
+[package]
+name = "disk-cache"
+version = "0.1.0"
+edition = "2024"
+description = "Caches data in files on disk"
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/sundresh/disk-cache"
+homepage = "https://github.com/sundresh/disk-cache"
+documentation = "https://docs.rs/disk-cache"
+
+[dependencies]
